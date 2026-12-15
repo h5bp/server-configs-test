@@ -16,7 +16,7 @@
     "mime-types": "^3.0.2"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "jest": "^30.5.2",
     "standard": "^17.1.2"
   },
