@@ -17,7 +17,7 @@ for (const suite of testSuites) {
     const type = request.responseHeaders?.['Content-Type'] || mime.contentType(file)
     let content = {
       'Content-Type': type || null,
-      'Content-Encoding': (typeof type === "string" && compressible(type)) ? 'gzip' : null
+      'Content-Encoding': (typeof type === 'string' && compressible(type)) ? 'gzip' : null
     }
     if (suite.default && suite.default.responseHeaders) {
       content = Object.assign(content, suite.default.responseHeaders)
