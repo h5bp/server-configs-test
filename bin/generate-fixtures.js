@@ -2,7 +2,7 @@ const path = require('path')
 const zlib = require('zlib')
 const fs = require('fs-extra')
 const mime = require('mime-types')
-const compressible = require('compressible').compressible
+const compressible = require('compressible')
 const testSuites = require('../lib/basic-file-access.json')
 
 const outputDir = 'dist/fixtures'
